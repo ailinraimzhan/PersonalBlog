@@ -1,0 +1,226 @@
+body {
+    content: '😃';
+    background-color: #DD7BDF;
+    display: inline-block;
+}
+
+p {
+    color: rgb(255, 187, 225);
+    font-family: Impact, fantasy;
+}
+
+h2 {
+    content: '😃';
+    color: rgb(179, 191, 255);
+    background-color: #FFF58A;
+    border: 3px dotted cyan;
+    font-family: Lobster, cursive;
+    text-align: center;
+    text-decoration: 2px rgb(0, 246, 181) underline;
+    padding: 8px;
+}
+
+#About-h2 {
+    color: rgb(179, 191, 255);
+    background-color: #FFF58A;
+}
+
+p::first-letter {
+    color: white;
+}
+
+p::first-line {
+    font-size: 1.5em;
+}
+
+#img-1 {
+    width: 250px;
+    border-radius: 50px;
+    border-left: #A3CCDA solid 4px;
+    border-top: #BDE3C3 dashed 4px;
+    border-bottom: rgb(248, 247, 186) dotted 4px;
+    border-right: rgb(245, 210, 210) solid 4px;
+}
+
+.btn {
+    font-size: 20px;
+    background-color: #F8F8E1;
+    border: none;
+    border-radius: 50px;
+    padding: 30px;
+    cursor: pointer;
+    margin-left: 40%;
+    position: sticky;
+    z-index: 1;
+}
+
+.btn:hover {
+    background-color: rgb(138, 204, 213);
+    transition-duration: 2s;
+}
+
+#img-happy {
+    content: '😃';
+    width: 40%;
+    height: 40%;
+    border-radius: 25px;
+    border: 4px white solid;
+}
+
+.parent-a:hover {
+    background-color: white;
+    cursor: crosshair;
+}
+
+input:checked {
+    outline: 2px dashed white;
+}
+
+li:nth-child(even) {
+    border: 2px solid #29ff45;
+    background-color: rgb(255, 172, 63);
+}
+
+li:nth-child(odd) {
+    border: 4px dotted white;
+    background-color: rgb(220, 20, 60);
+}
+
+li:first-child {
+    background-color: beige;
+}
+
+li:last-child {
+    background-color: skyblue;
+    border: none;
+}
+
+#input-text {
+    color: rgb(0, 0, 0);
+}
+
+#input-text:hover {
+    background-color: #450693;
+    color: rgb(255, 63, 127);
+}
+
+li {
+    margin: 7px;
+    padding: 7px;
+}
+
+#img-2 {
+    width: 250px;
+    border-radius: 50px;
+    border-left: #A3CCDA solid 4px;
+    border-top: #BDE3C3 dashed 4px;
+    border-bottom: rgb(248, 247, 186) dotted 4px;
+    border-right: rgb(245, 210, 210) solid 4px;
+    box-sizing: border-box;
+}
+
+#img-3 {
+    width: 250px;
+    border-radius: 50px;
+    border-left: #A3CCDA solid 4px;
+    border-top: #BDE3C3 dashed 4px;
+    border-bottom: rgb(248, 247, 186) dotted 4px;
+    border-right: rgb(245, 210, 210) solid 4px;
+    box-sizing: border-box;
+}
+
+#img-4 {
+    width: 250px;
+    border-radius: 50px;
+    border-left: #A3CCDA solid 4px;
+    border-top: #BDE3C3 dashed 4px;
+    border-bottom: rgb(248, 247, 186) dotted 4px;
+    border-right: rgb(245, 210, 210) solid 4px;
+    box-sizing: border-box;
+}
+
+li:hover {
+    color: #33A1E0;
+    background-color: #FFF9AF;
+}
+
+h1 {
+    color: white;
+}
+
+.parent-img {
+    display: flex;
+    flex-direction: row;
+}
+
+figcaption {
+    color: whitesmoke;
+    border: dashed 3px cyan;
+}
+
+#notification-div {
+    background-color: #73C8D2;
+    color: #F5F1DC;
+    padding: 15px;
+    border: 2px solid #0046FF;
+    border-radius: 5px;
+    width: 25%;
+    position: relative;
+    left: 50px;
+}
+
+summary {
+    position: absolute;
+    bottom: 5px;
+}
+
+img {
+    position: static;
+    border-radius: 15px;
+}
+
+a {
+    margin: 15px;
+}
+
+footer > a:hover {
+    background-color: magenta;
+    transition-duration: 2s;
+}
+
+h3 {
+    font-family: Dancing, cursive;
+}
+
+#p-footer {
+    font-family: Dancing, cursive;
+    color: black;
+}
+
+#p-footer::first-letter {
+    color: red;
+}
+
+#arrowup {
+    margin-left: 85%;
+}
+
+h4 {
+    color: white;
+    text-align: center;
+    font-size: 20px;
+}
+
+.btn2 {
+    font-size: 20px;
+    background-color: purple;
+    border: none;
+    border-radius: 20px;
+    padding: 15px;
+    cursor: pointer;
+}
+
+.btn2:hover {
+    background-color: skyblue;
+    transition-duration: 2s;
+}
